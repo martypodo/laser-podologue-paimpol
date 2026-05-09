@@ -1,0 +1,45 @@
+# robots.txt — Cabinet Podologie Paimpol · Laser Thérapeutique
+# https://laser-podologue-paimpol.fr/
+
+User-agent: *
+Allow: /
+
+# Bots IA explicitement autorisés (AEO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# Sitemap & resources for LLMs
+Sitemap: https://laser-podologue-paimpol.fr/sitemap.xml
